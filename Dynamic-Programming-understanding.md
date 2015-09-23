@@ -1,0 +1,1 @@
+state->transition methods 1,2,3->state;  previous state is optimized;  we always need to choose a transition methods by Math.max/min{1,2,3}; 
